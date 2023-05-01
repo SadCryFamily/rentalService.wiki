@@ -5,6 +5,6 @@ Welcome to the RentalService Wiki! This wiki serves as a resource for developers
 ## Table of Contents
 
 - [Environment Setup]()
-- [Deployment](https://github.com/SadCryFamily/rentalService/wiki/_new#deployment)
+- [Deployment](https://github.com/SadCryFamily/rentalService/wiki/Deployment)
 - [API Documentation]()
 
