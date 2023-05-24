@@ -16,8 +16,8 @@ To access the API endpoints, authentication and authorization are required using
 
 ## API Endpoints
 
-- [Customer API](https://github.com/SadCryFamily/rentalService/wiki/_new#customer)
-- [Rental API](https://github.com/SadCryFamily/rentalService/wiki/_new#rental)
+- [Customer API](https://github.com/SadCryFamily/rentalService/wiki/API-Documentation#customer)
+- [Rental API](https://github.com/SadCryFamily/rentalService/wiki/API-Documentation#rental)
 
 ### Customer
 
